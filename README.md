@@ -80,7 +80,6 @@ Digital Bank can be deployed as a single standalone application service or be de
 * [CodeSV](http://codesv.io/) - Unit Testing with Mock Services
 * [BlazeMeter](https://www.blazemeter.com/) - Functional / Performance API & UI Testing Services
 
-
 ## Authors
 
 [Mark Asbury](https://github.com/asburymr)
